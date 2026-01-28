@@ -40,10 +40,6 @@ custom-payload-encoder-framework/
 
 ├── README.md
 
-├── requirements.txt
-
-└── LICENSE
-
 ```
 
 
