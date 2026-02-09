@@ -217,3 +217,4 @@ if __name__ == "__main__":
     # Base64 module 
     # XOR module added
     # After adding: # ROT13 module added
+    # After adding: # EvasionTester added
