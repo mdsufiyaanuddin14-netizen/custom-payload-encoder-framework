@@ -218,3 +218,4 @@ if __name__ == "__main__":
     # XOR module added
     # After adding: # ROT13 module added
     # After adding: # EvasionTester added
+    # After adding: # Reporter added
