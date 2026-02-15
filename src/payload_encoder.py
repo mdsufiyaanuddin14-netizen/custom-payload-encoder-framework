@@ -220,3 +220,5 @@ if __name__ == "__main__":
     # After adding: # EvasionTester added
     # After adding: # Reporter added
     # After adding: # Fixed report saving
+    # After adding: # Fixed symbols
+    
