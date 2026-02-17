@@ -55,3 +55,227 @@ SUMMARY & EVASION INSIGHTS:
   Bypassed             : 3
   Bypass Rate          : 75.0%
 ======================================================================
+
+======================================================================
+TEST RUN: 2026-02-17 11:41:50
+======================================================================
+======================================================================
+  PAYLOAD ENCODING & OBFUSCATION REPORT
+  Generated: 2026-02-17 11:41:50
+======================================================================
+
+[ORIGINAL PAYLOAD]
+  cmd.exe /c whoami
+  Length: 17 chars
+
+======================================================================
+ENCODED VERSIONS:
+----------------------------------------------------------------------
+
+[Base64 - Encoded]
+  Y21kLmV4ZSAvYyB3aG9hbWk=
+  Length: 24 chars
+[Base64 - Decoded]
+  cmd.exe /c whoami
+
+[XOR - Encoded]
+  616f662c677a67222d6122756a6d636f6b
+  Length: 34 chars
+[XOR - Decoded]
+  cmd.exe /c whoami
+
+[ROT13 - Encoded]
+  pzq.rkr /p jubnzv
+  Length: 17 chars
+[ROT13 - Decoded]
+  cmd.exe /c whoami
+
+======================================================================
+EVASION TEST RESULTS:
+----------------------------------------------------------------------
+
+[Original]: DETECTED ✓
+  Matched Signatures: cmd, whoami
+
+[Base64]: BYPASSED ✗
+
+[XOR]: BYPASSED ✗
+
+[ROT13]: BYPASSED ✗
+
+======================================================================
+SUMMARY & EVASION INSIGHTS:
+----------------------------------------------------------------------
+  Total methods tested : 4
+  Detected             : 1
+  Bypassed             : 3
+  Bypass Rate          : 75.0%
+======================================================================
+
+======================================================================
+TEST RUN: 2026-02-17 11:46:18
+======================================================================
+======================================================================
+  PAYLOAD ENCODING & OBFUSCATION REPORT
+  Generated: 2026-02-17 11:46:18
+======================================================================
+
+[ORIGINAL PAYLOAD]
+  powershell.exe -NoProfile -Command download
+  Length: 43 chars
+
+======================================================================
+ENCODED VERSIONS:
+----------------------------------------------------------------------
+
+[Base64 - Encoded]
+  cG93ZXJzaGVsbC5leGUgLU5vUHJvZmlsZSAtQ29tbWFuZCBkb3dubG9hZA==
+  Length: 60 chars
+[Base64 - Decoded]
+  powershell.exe -NoProfile -Command download
+
+[XOR - Encoded]
+  8f90889a8d8c979a9393d19a879adfd2b190af8d909996939adfd2bc9092929e919bdf9b90889193909e9b
+  Length: 86 chars
+[XOR - Decoded]
+  powershell.exe -NoProfile -Command download
+
+[ROT13 - Encoded]
+  cbjrefuryy.rkr -AbCebsvyr -Pbzznaq qbjaybnq
+  Length: 43 chars
+[ROT13 - Decoded]
+  powershell.exe -NoProfile -Command download
+
+======================================================================
+EVASION TEST RESULTS:
+----------------------------------------------------------------------
+
+[Original]: DETECTED ✓
+  Matched Signatures: powershell, download
+
+[Base64]: BYPASSED ✗
+
+[XOR]: BYPASSED ✗
+
+[ROT13]: BYPASSED ✗
+
+======================================================================
+SUMMARY & EVASION INSIGHTS:
+----------------------------------------------------------------------
+  Total methods tested : 4
+  Detected             : 1
+  Bypassed             : 3
+  Bypass Rate          : 75.0%
+======================================================================
+
+======================================================================
+TEST RUN: 2026-02-17 11:46:51
+======================================================================
+======================================================================
+  PAYLOAD ENCODING & OBFUSCATION REPORT
+  Generated: 2026-02-17 11:46:51
+======================================================================
+
+[ORIGINAL PAYLOAD]
+  cmd.exe /c ipconfig
+  Length: 19 chars
+
+======================================================================
+ENCODED VERSIONS:
+----------------------------------------------------------------------
+
+[Base64 - Encoded]
+  Y21kLmV4ZSAvYyBpcGNvbmZpZw==
+  Length: 28 chars
+[Base64 - Decoded]
+  cmd.exe /c ipconfig
+
+[XOR - Encoded]
+  212f266c273a27626d21622b32212d2c242b25
+  Length: 38 chars
+[XOR - Decoded]
+  cmd.exe /c ipconfig
+
+[ROT13 - Encoded]
+  pzq.rkr /p vcpbasvt
+  Length: 19 chars
+[ROT13 - Decoded]
+  cmd.exe /c ipconfig
+
+======================================================================
+EVASION TEST RESULTS:
+----------------------------------------------------------------------
+
+[Original]: DETECTED ✓
+  Matched Signatures: cmd
+
+[Base64]: BYPASSED ✗
+
+[XOR]: BYPASSED ✗
+
+[ROT13]: BYPASSED ✗
+
+======================================================================
+SUMMARY & EVASION INSIGHTS:
+----------------------------------------------------------------------
+  Total methods tested : 4
+  Detected             : 1
+  Bypassed             : 3
+  Bypass Rate          : 75.0%
+======================================================================
+
+======================================================================
+TEST RUN: 2026-02-17 11:47:08
+======================================================================
+======================================================================
+  PAYLOAD ENCODING & OBFUSCATION REPORT
+  Generated: 2026-02-17 11:47:08
+======================================================================
+
+[ORIGINAL PAYLOAD]
+  powershell.exe -Command Get-Process
+  Length: 35 chars
+
+======================================================================
+ENCODED VERSIONS:
+----------------------------------------------------------------------
+
+[Base64 - Encoded]
+  cG93ZXJzaGVsbC5leGUgLUNvbW1hbmQgR2V0LVByb2Nlc3M=
+  Length: 48 chars
+[Base64 - Decoded]
+  powershell.exe -Command Get-Process
+
+[XOR - Encoded]
+  322d352730312a272e2e6c273a27626f012d2f2f232c26620527366f12302d21273131
+  Length: 70 chars
+[XOR - Decoded]
+  powershell.exe -Command Get-Process
+
+[ROT13 - Encoded]
+  cbjrefuryy.rkr -Pbzznaq Trg-Cebprff
+  Length: 35 chars
+[ROT13 - Decoded]
+  powershell.exe -Command Get-Process
+
+======================================================================
+EVASION TEST RESULTS:
+----------------------------------------------------------------------
+
+[Original]: DETECTED ✓
+  Matched Signatures: powershell
+
+[Base64]: BYPASSED ✗
+
+[XOR]: BYPASSED ✗
+
+[ROT13]: BYPASSED ✗
+
+======================================================================
+SUMMARY & EVASION INSIGHTS:
+----------------------------------------------------------------------
+  Total methods tested : 4
+  Detected             : 1
+  Bypassed             : 3
+  Bypass Rate          : 75.0%
+======================================================================
