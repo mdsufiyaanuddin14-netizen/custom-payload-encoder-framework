@@ -214,11 +214,6 @@ def main():
 
 if __name__ == "__main__":
     main()
-    # Base64 module 
-    # XOR module added
-    # After adding: # ROT13 module added
-    # After adding: # EvasionTester added
-    # After adding: # Reporter added
-    # After adding: # Fixed report saving
-    # After adding: # Fixed symbols
+    
+
     
