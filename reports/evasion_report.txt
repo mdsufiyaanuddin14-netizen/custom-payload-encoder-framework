@@ -1,0 +1,57 @@
+
+
+======================================================================
+TEST RUN: 2026-02-17 10:31:41
+======================================================================
+======================================================================
+  PAYLOAD ENCODING & OBFUSCATION REPORT
+  Generated: 2026-02-17 10:31:41
+======================================================================
+
+[ORIGINAL PAYLOAD]
+  powershell.exe -ExecutionPolicy Bypass -Command whoami
+  Length: 54 chars
+
+======================================================================
+ENCODED VERSIONS:
+----------------------------------------------------------------------
+
+[Base64 - Encoded]
+  cG93ZXJzaGVsbC5leGUgLUV4ZWN1dGlvblBvbGljeSBCeXBhc3MgLUNvbW1hbmQgd2hvYW1p
+  Length: 72 chars
+[Base64 - Decoded]
+  powershell.exe -ExecutionPolicy Bypass -Command whoami
+
+[XOR - Encoded]
+  322d352730312a272e2e6c273a27626f073a272137362b2d2c122d2e2b213b62003b32233131626f012d2f2f232c2662352a2d232f2b
+  Length: 108 chars
+[XOR - Decoded]
+  powershell.exe -ExecutionPolicy Bypass -Command whoami
+
+[ROT13 - Encoded]
+  cbjrefuryy.rkr -RkrphgvbaCbyvpl Olcnff -Pbzznaq jubnzv
+  Length: 54 chars
+[ROT13 - Decoded]
+  powershell.exe -ExecutionPolicy Bypass -Command whoami
+
+======================================================================
+EVASION TEST RESULTS:
+----------------------------------------------------------------------
+
+[Original]: DETECTED ✓
+  Matched Signatures: powershell, exec, whoami, bypass
+
+[Base64]: BYPASSED ✗
+
+[XOR]: BYPASSED ✗
+
+[ROT13]: BYPASSED ✗
+
+======================================================================
+SUMMARY & EVASION INSIGHTS:
+----------------------------------------------------------------------
+  Total methods tested : 4
+  Detected             : 1
+  Bypassed             : 3
+  Bypass Rate          : 75.0%
+======================================================================
